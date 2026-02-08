@@ -11,7 +11,7 @@ Comprehensive documentation of all features in the FYP Translation & Learning Ap
 **Purpose**: Quick, one-off translations for short phrases and sentences
 
 **Key Features**:
-- **Voice Input**: Tap and hold microphone button to record
+- **Voice Input**: Tap microphone button to record
 - **Text Input**: Type directly for text-only translation
 - **Auto-Detect**: Automatically detects source language
 - **Manual Selection**: Choose from 10+ languages
@@ -20,8 +20,8 @@ Comprehensive documentation of all features in the FYP Translation & Learning Ap
 - **Auto-Save**: Translations automatically saved to history
 
 **Supported Languages**:
-- English (US, UK, AU, CA)
-- Mandarin (Simplified & Traditional Chinese)
+- English
+- Mandarin
 - Cantonese
 - Japanese
 - Korean
@@ -44,17 +44,10 @@ Comprehensive documentation of all features in the FYP Translation & Learning Ap
 **Key Features**:
 - **Live Conversation**: Continuous listening with automatic speaker detection
 - **Session Management**: Conversations grouped into named sessions
-- **Dual Voice Support**: Automatic language switching between speakers
+- **Dual Voice Support**: Toggle for language switching between speakers
 - **Visual Bubbles**: Chat-like interface with speaker identification
 - **Session History**: Review past conversations
-- **Session Rename**: Customize session names for organization
-
-**How It Works**:
-1. Select two languages for conversation
-2. Start listening
-3. App automatically detects which language is being spoken
-4. Translates and displays in conversation bubble format
-5. Saves entire conversation as a session
+- **Session Rename**: Customize session names
 
 **Use Cases**:
 - Language learning practice
@@ -71,36 +64,26 @@ Comprehensive documentation of all features in the FYP Translation & Learning Ap
 **Purpose**: Create personalized learning materials from translation history
 
 **Features**:
-- **Smart Generation**: Uses most frequent translations
 - **Language Pair Based**: Separate sheets for each language pair
 - **Organized Content**: Words categorized and explained
 - **AI-Powered**: Leverages generative AI for natural explanations
 - **Manual Refresh**: Regenerate with updated translations
 
 **Generation Criteria**:
-- Minimum 10 translation records for language pair
-- Must be logged-in user (not guest)
+- Minimum 5 translation records for language pair
 - One sheet per language pair
-- Can regenerate every 24 hours
-
-**Content Structure**:
-- Introduction to language pair
-- Common words and phrases from your history
-- Example sentences
-- Cultural notes
 
 ---
 
-### Interactive Quizzes
+### Quizzes
 
 **Purpose**: Test knowledge and earn coins through interactive quizzes
 
 **Features**:
 - **AI-Generated Questions**: Based on your learning sheet
 - **Multiple Choice**: 4 options per question
-- **Instant Feedback**: See correct answers immediately
 - **Coin Rewards**: Earn coins for correct answers
-- **Anti-Cheat System**: 5-layer verification ensures fair play
+- **Anti-Cheat System**: Verification ensures fair play
 - **Regeneration**: Create new quizzes from updated sheets
 
 **Quiz Details**:
@@ -111,9 +94,7 @@ Comprehensive documentation of all features in the FYP Translation & Learning Ap
 
 **Coin Rewards**:
 - Earn coins for correct answers
-- First attempt awards most coins
-- Regenerated quizzes give reduced rewards
-- Maximum daily limit prevents abuse
+- First attempt awards coins
 
 ---
 
